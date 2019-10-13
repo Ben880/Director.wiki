@@ -46,7 +46,9 @@ To get started you will need to add a few more things:
 
 ## Zones
 **Overview:** Zones can be used to determine which points the director can use.
+
 **Usage:** Add the zone prefab to the scene and adjust it to cover the area you desire. When the player enters the zone the director will automatically determine which points reside inside the zone. All logic set to use zones will now only spawn objects that are in the same zone as the player
+
 **Notes:** 
 * Zones can overlap but whenever a player enters a new zone only the points in that new zone will be usable by the director
 * Zones can cause lag when entering: since the director has to check each point inside the zone depending on how many points you have in a scene this may take a moment. The main issue is a list of all points are passed to several parts of the director which the GC then has to clean up and will lag when it does so. This issue is being looked into.
