@@ -3,6 +3,7 @@ Welcome to the Director wiki!
 [Quick Start Guied](https://github.com/Ben880/Director/wiki/Quick-Start-Guide)
 # Using the Director
 * [The Director](https://github.com/Ben880/Director/wiki/The-Director)
+* [Input Scripts](https://github.com/Ben880/Director/wiki/Input-Scripts)
 * [Points](https://github.com/Ben880/Director/wiki/Points)
 # Script Documentation
 Nothing here yet.
