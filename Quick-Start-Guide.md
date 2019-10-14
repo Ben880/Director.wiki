@@ -1,9 +1,9 @@
 # Director Systems
 ## Basic
-**Overview:** To start using the director add one of the D_Director prefabs to the scene. The director has several parts for organization. The base is where all of the data stored, Inputs are where the input scripts reside, and Logic is where the logic scrips reside. Most director scripts are children of MonoBehavior and can reside anywhere. Logic scripts however, use their own system for executing and scripts should reside under the Logic gameObject.
-To get started you will need to add a few more things:
-* Points (see setion below)
-* input scripts: since the goal is to make the director addable to a game at any point the director does not handle your gameplay variable like health. Instead you should add a simple script to update the directors data.
+To get started you will need to add a few things your scene:
+* D_Director prefab ([The Director Page](https://github.com/Ben880/Director/wiki/The-Director))
+* Point prefabs (See section below for more info)
+* input scripts since the goal is to make the director addable to a game at any point the director does not handle your gameplay variable like health. Instead you should add a simple script to update the directors data.
 
 **Health Example**
 1. Create script that extends D_InputObject
@@ -21,7 +21,7 @@ To get started you will need to add a few more things:
 
 **Usage:** add one of the point prefabs to your scene and configure any scripts through the editor. 
 
-[More info](https://github.com/Ben880/Director/wiki/Points)
+[Points Page](https://github.com/Ben880/Director/wiki/Points)
 
 ## Zones
 **Overview:** Zones can be used to determine which points the director can use.
