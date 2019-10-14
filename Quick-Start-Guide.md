@@ -1,26 +1,23 @@
-# Director Systems
 ## Basic
-To get started you will need to add a few things to your scene:
-* D_Director prefab ([The Director Page](https://github.com/Ben880/Director/wiki/The-Director))
-* Point prefabs (See section below for more info)
-* input scripts ([Input Scripts Page](https://github.com/Ben880/Director/wiki/Input-Scripts))
-**Health Example**
+### Goal 
+This guide will help you set up the director to control health spawns.
+### Setting Up The Director
+To get started you need to add a few things to your scene:
+* D_DirectorBasic prefab ([The Director Page](https://github.com/Ben880/Director/wiki/The-Director))
+* HealthPoint prefabs (See section below for more info)
+* input script for health ([Input Scripts Page](https://github.com/Ben880/Director/wiki/Input-Scripts))
+
+### Creating a Health Input Script
 1. Create script that extends D_InputObject
 2. in the Start method make sure to add base.Start();
 3. in the update method add director.getData().getFloat("Health").value = yourFunction();
 4. add the script to the Directors Inputs object (or anywhere you like)
-### Data Names
-* Health
-* Total Distance
-* Traversed Distance
-* Total Time
-* Checkpoint Time
 ## Points
 **Overview:** Points are in world locations that can be added in for the director to interact with. Most of the directors functionality will use these to spawn specified objects.
 
 **Usage:** add one of the point prefabs to your scene and configure any scripts through the editor. 
 
-[Points Page](https://github.com/Ben880/Director/wiki/Points)
+**More Info:** [Points Page](https://github.com/Ben880/Director/wiki/Points)
 
 ## Zones
 **Overview:** Zones can be used to determine which points the director can use.
