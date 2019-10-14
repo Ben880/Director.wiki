@@ -1,10 +1,9 @@
 # Director Systems
 ## Basic
-To get started you will need to add a few things your scene:
+To get started you will need to add a few things to your scene:
 * D_Director prefab ([The Director Page](https://github.com/Ben880/Director/wiki/The-Director))
 * Point prefabs (See section below for more info)
-* input scripts since the goal is to make the director addable to a game at any point the director does not handle your gameplay variable like health. Instead you should add a simple script to update the directors data.
-
+* input scripts ([Input Scripts Page](https://github.com/Ben880/Director/wiki/Input-Scripts))
 **Health Example**
 1. Create script that extends D_InputObject
 2. in the Start method make sure to add base.Start();
