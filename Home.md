@@ -2,7 +2,7 @@ Welcome to the Director wiki!
 # Getting Started
 [Quick Start Guied](https://github.com/Ben880/Director/wiki/Quick-Start-Guide)
 # Using the Director
-
+[The Director](https://github.com/Ben880/Director/wiki/The-Director)
 [Points](https://github.com/Ben880/Director/wiki/Points)
 # Script Documentation
 Nothing here yet.
