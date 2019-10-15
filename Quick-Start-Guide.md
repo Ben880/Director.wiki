@@ -5,6 +5,7 @@ This guide will help you set up the director to control health spawns.
 To get started you need to add a few things to your scene:
 * D_DirectorBasic prefab ([The Director Page](https://github.com/Ben880/Director/wiki/The-Director))
 * HealthPoint prefabs (See section below for more info)
+* A StartPoint and an EndPoint
 * input script for health ([Input Scripts Page](https://github.com/Ben880/Director/wiki/Input-Scripts))
 
 ### Creating a Health Input Script
