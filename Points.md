@@ -1,5 +1,5 @@
 ## Points
-**Overview:** Points are in world locations that can be added in for the director to interact with. Most of the directors functionality will use these to spawn specified objects.
+**Overview:** Points are in world locations that can be added in for the director to interact with. Most of the directors functionality will use these to spawn or enable specified objects.
 
 **Usage:** add one of the point prefabs to your scene and configure any scripts through the editor. There are generally 2 types of scripts for theses points they either instantiate objects or enable them. 
 * To use the enabler type drag the object you wish to place into its location and add its instance to the script. You can leave the object enabled the director will enable/disable it when the scene is loaded in play mode. 
