@@ -4,15 +4,17 @@ This guide will help you understand basic usage and set up the director to contr
 ### Overview of the Director
 The director has the ability to control spawning or enabling of objects. To be able to do this it uses a point system (as in coordinate points in the scene). These are just sphere prefabs with some special scripts and a tag to specify what that point is in charge of, for example, the `HealthPoint` tag indicates the point spawns health. For more info on creating, placing, and editing specific points see the [Points Page](https://github.com/Ben880/Director/wiki/Points). Under the logic gameObject of the director prefab is where most of the configuration will happen for the director. Under the Input section is where the scripts that update the directors data are located. The director has its own set of data that needs to be update thus you will need scripts to do things like update the director's value for health to match your copy. This is to make sure the director has no hindrance to development when added to a project. 
 # Setting Up The Director
-To get started you need to add a few things to your scene:
+**To get started you need to add a few things to your scene:**
 1. D_DirectorBasic prefab ([The Director Page](https://github.com/Ben880/Director/wiki/The-Director))
 2. A few SpawnHealth prefabs (See section below for more info)
 3. A StartPoint and an EndPoint
 4. input script for health (see below or [Input Scripts Page](https://github.com/Ben880/Director/wiki/Input-Scripts))
 (**note:** if you have UFPS skip this and enable the D_HealthInput script)
 
-After adding these you should configure the health spawning script under the logic portion of the director (See below). You should also take a look at the health points and make sure they are configured properly (See below).
+**After adding these you should configure:**
 
+5. The health spawning script under the logic portion of the director (See below). 
+6. The health points and make sure they are configured properly (See below).
 
 ### Creating a Health Input Script
 1. Create script that extends D_InputObject
