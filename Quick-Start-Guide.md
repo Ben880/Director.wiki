@@ -1,6 +1,5 @@
 # Overview
 **Next Section:** [Setting Up The Director](https://github.com/Ben880/Director/wiki/Quick-Start-Guide/_edit#setting-up-the-director)   
-**Goal:** This section of the guide will describe parts of the director to help you understand basic usage of the director.
 ### Overview of the Director
 The director receives external data through input scripts and stores it in a custom dictionary as a float. This data can then be used to configure Spawn Controllers, along with other settings, to spawn objects at specified points.   
 ### Inputs
@@ -42,6 +41,7 @@ Zones can be used to determine which points the director can use. To use add the
 3. in the update method add director.getData().getFloat("Health").value = yourFunction();
 4. add the script to the Directors Inputs object (or anywhere you like)
 ### Configuring the Spawn Controllers (This may be outdated)
+![Spawn Controller Config](https://github.com/Ben880/Director/blob/master/Images/SpawnControllerConfig.PNG)
 **Spawn Location Rules**
 * Ignore Seen: if checked the director will use spawn points that the player has seen
 * Spawn Location: determines how the points should be selected from the world
