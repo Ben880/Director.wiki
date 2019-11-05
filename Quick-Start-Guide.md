@@ -40,24 +40,27 @@ Zones can be used to determine which points the director can use. To use add the
 2. in the Start method make sure to add base.Start();
 3. in the update method add director.getData().getFloat("Health").value = yourFunction();
 4. add the script to the Directors Inputs object (or anywhere you like)
-### Configuring the Spawn Controllers (This may be outdated)
-![Spawn Controller Config](https://github.com/Ben880/Director/blob/master/Images/SpawnControllerConfig.PNG)
+### Configuring the Spawn Controllers 
+**Spawn Type**
+* Spawn Type: determines what type of object the script will spawn     
+
+**Spawn Quantity Rules**
+* Spawn Quantity: determines how many items will be spawned for each time the conditions are true. (`Single`, `Batch`, `Stream`)
+* Base Batch Quantity: determines how many items will be spawned for batch spawning       
+
 **Spawn Location Rules**
 * Ignore Seen: if checked the director will use spawn points that the player has seen
-* Spawn Location: determines how the points should be selected from the world
-* Min/Max range: bounds on the range option for Spawn Location
+* Spawn Location: determines how the points should be selected from the world (`Range`, `Zone`, `Random`)
+* Min/Max range: bounds on the range option for Spawn Location    
 
 **Spawn Selection Rules**
-* Spawn Selection: determines the order of checking available spawn points 
+* Spawn Selection: determines the order of checking available spawn points (`Closest To Player`, `Closest To Player and End`, `Random`, `First`)      
 
-**Spawn Type Rules**
-* Spawn Condition: based on player health when should health spawn. planned feature for controlling what types of health are spawned to keep player at health level
-* Target Health: what health should the director try to keep the player at
-* Force Spawn Threshold: when should the director ignore all other criteria and spawn health regardless
-* Min/max range amount: if the director is using range spawn condition what how much above/below the target health is the lower/upper bound.
+**Spawn Controller Script in Editor**    
+![Spawn Controller Config](https://github.com/Ben880/Director/blob/master/Images/SpawnControllerConfig.PNG)
 
-**Spawn Frequency Rules**
-* Spawn Frequency: how often can we spawn points when thy are needed
-* Min/Max time: range of the timer for spawning new health.
+
+
+
 ### Configuring HealthPoints
 Ensure there is some type of spawn/enable script and configure options. Ensure there is a gameObject assigned or a prefab depending on the script type.
