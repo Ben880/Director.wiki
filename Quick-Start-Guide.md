@@ -58,9 +58,14 @@ Zones can be used to determine which points the director can use. To use add the
 
 **Spawn Controller Script in Editor**    
 ![Spawn Controller Config](https://github.com/Ben880/Director/blob/master/Images/SpawnControllerConfig.PNG)
-
-
-
-
-### Configuring HealthPoints
-Ensure there is some type of spawn/enable script and configure options. Ensure there is a gameObject assigned or a prefab depending on the script type.
+### Configuring SpawnPoints
+**Spawn points need the following**
+1. A `PointObject` tag assigned in the `gameObject` section
+2. A `spawn`/`enable` script
+3. A `gameObject` or a `Prefab` assigned under the `spawn`/`enable` script
+**Configuration**
+* Spawn Type: defines what type of object the point is spawning
+* Delete After Spawn: not used?
+* Ignore Spawnable: Ignores if point has already spawned an object and will continue to allow spawning
+* Ignore Seen: Ignores weather or not the point has been seen and will spawn even if the player has seen the point
+* Ignore Zone: Ignores weather or not the point is in the zone and will spawn even if the the point is outside of the zone.
