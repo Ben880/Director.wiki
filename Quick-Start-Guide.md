@@ -63,6 +63,7 @@ Zones can be used to determine which points the director can use. To use add the
 1. A `PointObject` tag assigned in the `gameObject` section
 2. A `spawn`/`enable` script
 3. A `gameObject` or a `Prefab` assigned under the `spawn`/`enable` script
+
 **Configuration**
 * Spawn Type: defines what type of object the point is spawning
 * Delete After Spawn: not used?
