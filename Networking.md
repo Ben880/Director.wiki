@@ -1,5 +1,7 @@
 # Networking
 
+For server-side networking see [Director Server](https://github.com/Ben880/Director-Server/wiki)
+
 ### Overview of networking
 The networking system collects data, settings, and available commands and packages the data up. This package is sent to a server to be distributed to the clients. 
 ### Pages
