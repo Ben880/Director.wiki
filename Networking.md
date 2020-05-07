@@ -3,11 +3,15 @@
 ### Overview of networking
 The networking system collects data, settings, and available commands and packages the data up. This package is sent to a server to be distributed to the clients. 
 ### Pages
-* [ServerConnection](https://github.com/Ben880/Director/wiki/ServerConnection)
+* [Server Connection](https://github.com/Ben880/Director/wiki/ServerConnection)
 * [Command Tracker](https://github.com/Ben880/Director/wiki/CommandTracker)
+* [Routing Protobufs](https://github.com/Ben880/Director/wiki/Routing)
 
 ### Network Settings
-The network settings keep track of needed data for the system to work and are handled privately by ServerConnection 
+The network settings keep track of needed the name of the client and if the session is public
+
+### Network Config
+The network settings keep track of port and IP needed by ServerConnection 
 
 ### Metrics Compiler
 
